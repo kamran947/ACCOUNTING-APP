@@ -1,0 +1,87 @@
+{
+    "customers": [],
+    "suppliers": [],
+    "raw_materials": [
+        {
+            "name": "oil",
+            "quantity": 0.0,
+            "unit": "",
+            "price": 0.0,
+            "total_value": 0.0,
+            "date": "2026-01-31"
+        },
+        {
+            "name": "oil",
+            "quantity": 5.0,
+            "unit": "50ml",
+            "price": 50.0,
+            "total_value": 250.0,
+            "date": "2026-01-31"
+        }
+    ],
+    "finished_goods": [
+        {
+            "name": "caps",
+            "quantity": 50.0,
+            "unit": "20",
+            "price": 10.0,
+            "total_value": 500.0,
+            "date": "2026-01-31"
+        }
+    ],
+    "stock_in": [
+        {
+            "item": "bottles",
+            "quantity": 3.0,
+            "unit": "3",
+            "price": 10.0,
+            "total": 30.0,
+            "notes": "",
+            "date": "2026-01-31 23:38:53.838055"
+        }
+    ],
+    "stock_out": [
+        {
+            "item": "box",
+            "quantity": 3.0,
+            "unit": "6",
+            "price": 20.0,
+            "total": 60.0,
+            "notes": "",
+            "date": "2026-01-31 23:40:08.985716"
+        }
+    ],
+    "conversions": [
+        {
+            "input_item": "maida",
+            "input_qty": 10.0,
+            "output_item": "bread",
+            "output_qty": 25.0,
+            "notes": "10kg maida se 25 bready ready",
+            "date": "2026-01-31 23:42:57.280603"
+        }
+    ],
+    "purchases": [
+        {
+            "supplier": "Ali trader ",
+            "item": "marble",
+            "quantity": 50.0,
+            "price": 80.0,
+            "total": 4000.0,
+            "notes": "wholesale marble purchase for factory stock\n",
+            "date": "2026-01-31 23:45:31.296889"
+        }
+    ],
+    "sales": [
+        {
+            "customer": "Ahmad khan ",
+            "item": "mobile charger",
+            "quantity": 2.0,
+            "price": 500.0,
+            "total": 1000.0,
+            "notes": "cash sale\n",
+            "date": "2026-01-31 23:49:35.835701"
+        }
+    ],
+    "last_login": "2026-01-31 23:35:17.031957"
+}

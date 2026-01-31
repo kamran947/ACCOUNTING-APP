@@ -1,0 +1,95 @@
+{
+    "customers": [
+        {
+            "name": "imran",
+            "phone": "0215484515458",
+            "email": "mrprogrammar17@gmail.com",
+            "address": "xyz",
+            "date": "2026-02-01"
+        }
+    ],
+    "suppliers": [
+        {
+            "name": "xyz",
+            "phone": "545456465456",
+            "email": "killerxangel99@gmail.com",
+            "address": "mmm",
+            "date": "2026-02-01"
+        }
+    ],
+    "raw_materials": [
+        {
+            "name": "oil",
+            "quantity": 5.0,
+            "unit": "50ml",
+            "price": 50.0,
+            "total_value": 250.0,
+            "date": "2026-02-01"
+        }
+    ],
+    "finished_goods": [
+        {
+            "name": "caps",
+            "quantity": 20.0,
+            "unit": "6",
+            "price": 100.0,
+            "total_value": 2000.0,
+            "date": "2026-02-01"
+        }
+    ],
+    "stock_in": [
+        {
+            "item": "bottles",
+            "quantity": 50.0,
+            "unit": "9",
+            "price": 10.0,
+            "total": 500.0,
+            "notes": "xyz",
+            "date": "2026-02-01 00:38:48.632830"
+        }
+    ],
+    "stock_out": [
+        {
+            "item": "water",
+            "quantity": 60.0,
+            "unit": "2",
+            "price": 30.0,
+            "total": 1800.0,
+            "notes": "xyz",
+            "date": "2026-02-01 00:39:31.889458"
+        }
+    ],
+    "conversions": [
+        {
+            "input_item": "oil",
+            "input_qty": 30.0,
+            "output_item": "bottles",
+            "output_qty": 30.0,
+            "notes": "",
+            "date": "2026-02-01 00:40:12.116445"
+        }
+    ],
+    "purchases": [
+        {
+            "supplier": "kamran trader",
+            "item": "boxes",
+            "quantity": 600.0,
+            "price": 70.0,
+            "total": 42000.0,
+            "notes": "purchase by kamran traders",
+            "date": "2026-02-01 00:41:19.214607"
+        }
+    ],
+    "sales": [
+        {
+            "customer": "ali",
+            "item": "boxes",
+            "quantity": 100.0,
+            "price": 20.0,
+            "total": 2000.0,
+            "notes": "",
+            "date": "2026-02-01 00:42:53.310842"
+        }
+    ],
+    "last_login": "2026-02-01 00:36:02.139012"
+}
